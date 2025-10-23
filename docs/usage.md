@@ -1,0 +1,1 @@
+Use /health and /say routes for interaction.

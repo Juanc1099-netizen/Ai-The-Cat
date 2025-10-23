@@ -1,0 +1,13 @@
+{
+  "name": "ai-the-cat",
+  "version": "1.0.0",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "aicat:read": "node src/ai_token.js read"
+  },
+  "dependencies": {
+    "@solana/web3.js": "^1.95.0",
+    "@solana/spl-token": "^0.4.0"
+  }
+}

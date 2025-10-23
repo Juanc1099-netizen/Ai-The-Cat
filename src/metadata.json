@@ -1,0 +1,9 @@
+{
+  "name": "Ai The Cat",
+  "symbol": "AICAT",
+  "description": "Open-source AI framework + SPL token for multimodal cat agents.",
+  "supply": 1000000000,
+  "network": "Solana",
+  "standard": "SPL",
+  "creator": "AiCat Community"
+}
